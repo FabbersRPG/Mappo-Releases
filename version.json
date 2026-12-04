@@ -1,5 +1,5 @@
 {
-  "version": "0.1.0-beta",
-  "zipUrl": "https://github.com/FabbersRPG/Mappo-Releases/releases/download/v0.1.0-beta/Mappo_Build.zip",
+  "version": "0.1.1-beta",
+  "zipUrl": "https://github.com/FabbersRPG/Mappo-Releases/releases/download/v0.1.1-beta/Mappo_Build.zip",
   "changelog": "- Novo menu por papel (Mestre, Jogador e Observador).\n- Campanhas isoladas, recorte de capa/background e sincronia online."
 }
